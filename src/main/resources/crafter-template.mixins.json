@@ -1,7 +1,7 @@
 {
   "required": true,
   "package": "justfatlard.crafter_template.mixin",
-  "compatibilityLevel": "JAVA_21",
+  "compatibilityLevel": "JAVA_25",
   "mixins": [
     "CrafterBlockMixin"
   ],
