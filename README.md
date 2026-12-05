@@ -31,8 +31,6 @@ With [block-tip](https://github.com/fatlard1993/block-tip) installed, looking at
 
 It also shows what that particular crafter is for, as a picture of the item its loaded pattern makes. This is only possible because of the rule: the template stays in the grid, so a crafter here always knows what it is for, and a wall of identical crafters stops being a wall of identical crafters.
 
-There is nothing to craft and nothing to fetch here, so there is no quest worth writing. The fact just needs saying at the moment somebody is looking at the block.
-
 ## Installing
 
 Server-side only, and Pandorical is not needed: players connect with an unmodified client. Singleplayer works too.
