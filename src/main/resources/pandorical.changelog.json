@@ -3,6 +3,9 @@
 		"Makes the Crafter keep one item in each slot, so your recipe pattern stays loaded as a template instead of being crafted away."
 	],
 	"versions": {
+		"1.1.8": [
+			"Mixins compile at Java 25's level, as the rest of the mod and the suite do."
+		],
 		"1.1.7": [
 			"Describes itself in one short line of what it adds."
 		],
