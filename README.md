@@ -6,14 +6,14 @@ The crafter stops one item short, so its recipe stays in the grid.
 
 ## How It Works
 
-Place your recipe ingredients in the Crafter with **at least 2 of each item**. The Crafter will craft normally until any slot reaches 1 item, then it stops - preserving that item as a template.
+Place your recipe ingredients in the Crafter with **at least 2 of each item**. The Crafter will craft normally until any slot reaches 1 item, then it stops, preserving that item as a template.
 
 **Example:** Put 10 planks in one slot and 5 in the slot below it, so the Crafter crafts sticks. It will craft until one slot hits 1 item remaining, then stop, with the fail click a Crafter makes when it cannot craft. The remaining items lock in your recipe pattern.
 
 ### Why This Is Useful
 
-- **Recipe locking** - The template items prevent other recipes from being accidentally crafted
-- **Automation friendly** - Feed items via hopper, output goes out, template stays put
+- **Recipe locking**: The template items prevent other recipes from being accidentally crafted
+- **Automation friendly**: Feed items via hopper, output goes out, template stays put
 
 ### Good to Know
 
