@@ -1,7 +1,8 @@
 {
 	"overview": [
-		"Makes the Crafter keep one item in each slot, so your recipe pattern stays loaded as a template instead of being crafted away."
+		"A crafter stops one item short, so the last of each ingredient stays in the grid as the recipe. Load two or more and it crafts until then."
 	],
+	"group": "Redstone",
 	"versions": {
 		"1.1.11": [
 			"Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
@@ -12,14 +13,8 @@
 		"1.1.9": [
 			"Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
 		],
-		"1.1.8": [
-			"Mixins compile at Java 25's level, as the rest of the mod and the suite do."
-		],
 		"1.1.7": [
 			"Describes itself in one short line of what it adds."
-		],
-		"1.1.6": [
-			"Its gametests build Pandorical's test kit as a subproject, as the rest of the suite's do."
 		],
 		"1.1.5": [
 			"A demo to play in PvP Dimensions' onboarding."
@@ -28,8 +23,7 @@
 			"Drop changelog notes for changes nothing in the game shows."
 		],
 		"1.1.0": [
-			"Looking at a crafter says what its template would craft, and that it stops one item short.",
-			"A crafter behaves like a crafter right up until it does, which reads as the block being broken."
+			"Looking at a crafter says what its template would craft, and that it stops one item short, so a crafter that has stopped no longer looks broken."
 		],
 		"1.0.0": [
 			"Load at least two of each ingredient and the Crafter crafts until a slot is down to its last.",

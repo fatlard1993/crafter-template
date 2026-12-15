@@ -1,6 +1,6 @@
 # Crafter Template
 
-A Fabric mod that makes the Crafter block retain 1 item in each slot, preserving your recipe pattern as a template.
+The crafter stops one item short, so its recipe stays in the grid.
 
 ![A crafter stopped with one plank left in each slot, its stick recipe kept as a template](screenshots/crafter-template-grid.png)
 
@@ -14,7 +14,6 @@ Place your recipe ingredients in the Crafter with **at least 2 of each item**. T
 
 - **Recipe locking** - The template items prevent other recipes from being accidentally crafted
 - **Automation friendly** - Feed items via hopper, output goes out, template stays put
-- **No duplication** - Items are consumed normally, just stops before the last one
 
 ### Good to Know
 
@@ -31,14 +30,16 @@ With [block-tip](https://github.com/fatlard1993/block-tip) installed, looking at
 
 It also shows what that particular crafter is for, as a picture of the item its loaded pattern makes. This is only possible because of the rule: the template stays in the grid, so a crafter here always knows what it is for, and a wall of identical crafters stops being a wall of identical crafters.
 
-## Installing
+## For server owners
+
+### Installing
 
 Server-side only, and Pandorical is not needed: players connect with an unmodified client. Singleplayer works too.
 
-## Development
+### Development
 
 Installing is in [DEVELOPMENT.md](DEVELOPMENT.md).
 
-## License
+### License
 
 MIT, see [LICENSE](LICENSE).
