@@ -4,9 +4,6 @@
 	],
 	"group": "Redstone",
 	"versions": {
-		"1.1.11": [
-			"Runs on Minecraft 26.4."
-		],
 		"1.1.10": [
 			"Tinkerer, a villager, meets you in its demo."
 		],
