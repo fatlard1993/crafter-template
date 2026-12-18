@@ -1,5 +1,7 @@
 # Crafter Template
 
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/crafter-template"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+
 The crafter stops one item short, so its recipe stays in the grid.
 
 ![A crafter stopped with one plank left in each slot, its stick recipe kept as a template](screenshots/crafter-template-grid.png)
